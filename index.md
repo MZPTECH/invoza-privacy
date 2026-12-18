@@ -14,10 +14,12 @@ If you select a logo, Invoza saves a reference to that file and requests continu
 
 This can include your business name, address, tax ID, clients' names and contact details, the names of team members or people who did the work, item and service names and descriptions, product SKUs and variants, quantities, prices, taxes, discounts, dates, notes, and payment status.
 
+Payment details you choose to add, such as bank account, UPI, or other payment instructions, along with the payment date and method you record for paid invoices.
+
 ## Files you save or share
 
 - **PDFs.** Invoza creates PDFs on your device. When you save one, you choose the destination. When you share one, Android grants the receiving app temporary read access to that PDF. The recipient can keep a copy. Invoza checks for and removes cached copies older than 24 hours the next time you share a PDF.
-- **Backups.** A backup contains your business profile, clients, catalog, invoices, and quotes. It excludes logo file references, app preferences, and purchase status. The JSON file is **unencrypted**. Save it somewhere private. Restoring a valid backup replaces the business records in the app.
+- **Backups.** A backup contains your business profile, including payment methods and instructions, clients, catalog, invoices, quotes, payment notes, and payment records. It excludes logo file references, app preferences, and purchase status. The JSON file is unencrypted, so it includes any bank or account details you entered. Save it somewhere private. Restoring a valid backup replaces the business records in the app.
 - **Other services.** If you choose email, messaging, or cloud storage, the provider may transmit or store the file under its own privacy policy. Check the destination and recipient before sharing client information.
 
 ## Google Play purchases
