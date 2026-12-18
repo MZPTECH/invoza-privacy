@@ -12,6 +12,8 @@ Invoza also remembers your preferences, such as your currency, payment terms, th
 
 If you select a logo, Invoza saves a reference to that file and requests continued read access so it can include the logo in PDFs. The file stays with the storage provider you selected.
 
+This can include your business name, address, tax ID, clients' names and contact details, the names of team members or people who did the work, item and service names and descriptions, product SKUs and variants, quantities, prices, taxes, discounts, dates, notes, and payment status.
+
 ## Files you save or share
 
 - **PDFs.** Invoza creates PDFs on your device. When you save one, you choose the destination. When you share one, Android grants the receiving app temporary read access to that PDF. The recipient can keep a copy. Invoza checks for and removes cached copies older than 24 hours the next time you share a PDF.
